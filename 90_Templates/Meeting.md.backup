@@ -1,0 +1,94 @@
+<%*
+// 1. Collect inputs with better defaults
+const supplier = await tp.system.prompt("Supplier (e.g., RESRG)", "", true);
+const projInput = await tp.system.prompt("Projects (comma-separated, optional)", "");
+const partsInput = await tp.system.prompt("Parts (comma-separated, optional)", "");
+const meetingTopic = await tp.system.prompt("Meeting topic", "", true);
+const meetingTime = await tp.system.prompt("Meeting time (HH:MM, optional)", "");
+const attendeesInput = await tp.system.prompt("Attendees (comma-separated)", "");
+
+const date = tp.date.now("YYYY-MM-DD");
+const dateFormatted = tp.date.now("YYYY-MM-DD dddd");
+const nextWeekDate = tp.date.now("YYYY-MM-DD", 7, tp.file.creation_date(), "YYYY-MM-DD");
+
+// 2. Rename the file and move to date-based folder
+const fileName = `${date} -- ${supplier} -- ${meetingTopic}`;
+await tp.file.rename(fileName);
+
+// 3. Move to date-based folder structure
+const monthFolder = tp.date.now("YYYY/MM-MMMM");
+const targetFolder = `02_Meetings/${monthFolder}`;
+await tp.file.move(targetFolder);
+
+// 4. Process links
+const projects = projInput ? projInput.split(",").map(p => `[[Project -- ${p.trim()}]]`) : [];
+const parts = partsInput ? partsInput.split(",").map(p => `[[Part -- ${p.trim()}]]`) : [];
+let entities = [`[[Supplier -- ${supplier}]]`];
+if (projects.length > 0) entities.push(...projects);
+if (parts.length > 0) entities.push(...parts);
+
+// 5. Process attendees
+const attendees = attendeesInput ? attendeesInput.split(",").map(a => a.trim()) : [];
+
+// 6. Format as inline YAML array
+const entitiesYaml = JSON.stringify(entities);
+const attendeesYaml = JSON.stringify(attendees);
+-%>
+---
+type: meeting
+created: <% tp.file.creation_date("YYYY-MM-DD") %>
+modified: <% tp.file.last_modified_date("YYYY-MM-DD") %>
+date: <% date %>
+time: <% meetingTime || "TBD" %>
+title: "<% meetingTopic %>"
+entities: <%- entitiesYaml %>
+attendees: <%- attendeesYaml %>
+status: completed
+summary: ""
+tags:
+  - meeting
+  - <% supplier.toLowerCase() %>
+next_meeting:
+---
+
+# <% dateFormatted %> — <% meetingTopic %>
+
+> [!abstract] Meeting Info
+> **Date**: `= this.date`
+> **Time**: `= this.time`
+> **Attendees**: `= join(this.attendees, ", ")`
+> **Related**: `= join(this.entities, ", ")`
+
+## Quick Summary
+_Brief overview of the meeting's purpose and outcomes_
+
+
+## Discussion Log
+| # | Concern / Topic | Next Steps | Owner | Due | Status |
+|---|------------------|------------|-------|-----|--------|
+| 1 | | | | | 🟡 |
+
+**Legend**: 🟢 Complete | 🟡 In Progress | 🔴 Blocked | ⚪ Not Started
+
+## Key Decisions
+-
+
+## Action Items
+- [ ] Sample task 📅 <% nextWeekDate %>
+
+## Follow-up
+- **Next Meeting**:
+- **Topics for Next Time**:
+  -
+
+---
+
+## Related Meetings
+```dataview
+TABLE date, summary
+FROM "02_Meetings"
+WHERE contains(entities, this.entities[0])
+  AND file.name != this.file.name
+SORT date DESC
+LIMIT 5
+```

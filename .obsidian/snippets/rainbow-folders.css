@@ -1,0 +1,65 @@
+/* Rainbow Folder Colors for Obsidian
+ * Applies cycling rainbow colors to folders
+ * Updated for Obsidian v1.6.3+
+ * Source: r-u-s-h-i-k-e-s-h/Obsidian-CSS-Snippets
+ */
+
+/* Rainbow folders with subfolders in different colors */
+.nav-folder-children .nav-folder:nth-child(9n + 1),
+.nav-files-container > div:nth-child(9n + 1) {
+  --folder-color: rgb(255, 89, 193);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 2),
+.nav-files-container > div:nth-child(9n + 2) {
+  --folder-color: rgb(255, 119, 153);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 3),
+.nav-files-container > div:nth-child(9n + 3) {
+  --folder-color: rgb(255, 169, 127);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 4),
+.nav-files-container > div:nth-child(9n + 4) {
+  --folder-color: rgb(255, 219, 101);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 5),
+.nav-files-container > div:nth-child(9n + 5) {
+  --folder-color: rgb(150, 214, 91);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 6),
+.nav-files-container > div:nth-child(9n + 6) {
+  --folder-color: rgb(96, 209, 181);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 7),
+.nav-files-container > div:nth-child(9n + 7) {
+  --folder-color: rgb(42, 204, 255);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 8),
+.nav-files-container > div:nth-child(9n + 8) {
+  --folder-color: rgb(112, 151, 255);
+  --nav-item-color: var(--folder-color);
+}
+
+.nav-folder-children .nav-folder:nth-child(9n + 9),
+.nav-files-container > div:nth-child(9n + 9) {
+  --folder-color: rgb(182, 97, 255);
+  --nav-item-color: var(--folder-color);
+}
+
+/* Hover effect */
+.nav-folder:hover {
+  filter: brightness(0.9);
+}

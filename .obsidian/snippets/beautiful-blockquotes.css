@@ -1,0 +1,125 @@
+/* Beautiful Blockquotes
+ * Styled blockquotes with gradients and quotation marks
+ * Source: Dmytro-Shulha/obsidian-css-snippets (Obsidianite style)
+ */
+
+/* Editor Mode */
+.cm-quote {
+  color: var(--text-normal) !important;
+}
+
+div:not(.CodeMirror-activeline)>.CodeMirror-line span.cm-formatting-quote {
+  color: transparent !important;
+  display: inline !important;
+}
+
+div:not(.CodeMirror-activeline)>.HyperMD-quote {
+  border-left: 4px solid var(--text-accent);
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+  line-height: 1.3em;
+  padding: 12px 0px 15px 8.5px;
+  margin-right: 15px !important;
+  margin-left: 15px !important;
+  border-top: transparent;
+  border-bottom: transparent;
+  background: linear-gradient(120deg, var(--background-secondary), var(--background-modifier-border));
+  display: inline-block;
+}
+
+div:not(.CodeMirror-activeline)>.HyperMD-quote::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0px;
+  height: 2px;
+  width: 60%;
+  background: linear-gradient(90deg, var(--text-accent), var(--background-modifier-border));
+}
+
+div:not(.CodeMirror-activeline)>.HyperMD-quote::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0px;
+  height: 2px;
+  width: 25%;
+  background: linear-gradient(90deg, var(--text-accent), var(--background-modifier-border));
+}
+
+/* Quotation Marks in Edit Mode */
+div:not(.CodeMirror-activeline)>.HyperMD-quote>span:first-of-type::before {
+  content: '"' !important;
+  font: 14px/20px italic Times, serif;
+  font-weight: 700;
+  font-size: 3em;
+  color: var(--text-accent);
+  left: 3px;
+  top: 15px;
+  position: relative;
+}
+
+/* Preview Mode */
+.markdown-preview-view blockquote {
+  position: relative;
+  padding: 1rem 2rem 1rem 3rem;
+  color: var(--text-normal);
+  line-height: 1.4em;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+  margin-bottom: 2em;
+  border-left: 4px var(--text-accent) solid;
+  border-top: transparent;
+  border-bottom: transparent;
+  background: linear-gradient(135deg, var(--background-secondary), var(--background-primary-alt));
+  border-right: transparent;
+  display: inline-block;
+  margin-right: 0 !important;
+}
+
+.markdown-preview-view blockquote::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0px;
+  height: 2px;
+  width: 60%;
+  background: linear-gradient(90deg, var(--text-accent), var(--background-primary-alt));
+}
+
+.markdown-preview-view blockquote::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0px;
+  height: 2px;
+  width: 25%;
+  background: linear-gradient(90deg, var(--text-accent), var(--background-primary-alt));
+}
+
+.markdown-preview-view blockquote p {
+  position: relative;
+}
+
+/* Quotation Marks in Preview Mode */
+.markdown-preview-view blockquote p:first-of-type::before {
+  content: '"';
+  font: 14px/20px italic Times, serif;
+  font-weight: 700;
+  font-size: 3em;
+  color: var(--text-accent);
+  position: absolute;
+  top: 0.1rem;
+  left: -1.8rem;
+}
+
+/* Vertical centering of text in blockquote */
+blockquote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

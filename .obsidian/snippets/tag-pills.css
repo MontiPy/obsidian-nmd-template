@@ -1,0 +1,53 @@
+/* Tag Pills
+ * Styled tags that look like pills/badges
+ * Source: Dmytro-Shulha/obsidian-css-snippets
+ * Note: Change border-radius from 15px to 4px for rectangular pills
+ */
+
+/* Edit Mode Tags */
+.CodeMirror-line span.cm-hashtag {
+  background-color: var(--text-accent);
+  color: white;
+  display: inline-block;
+  text-decoration: none !important;
+}
+
+.CodeMirror-line span.cm-hashtag-begin {
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  padding-left: 8px;
+  border-right: none;
+}
+
+.CodeMirror-line span.cm-hashtag-end {
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  padding-right: 8px;
+  border-left: none;
+}
+
+/* Preview Mode Tags */
+.tag:not(.token) {
+  border: none;
+  color: white !important;
+  font-size: 12px;
+  padding: 1px 8px 3px;
+  text-align: center;
+  border-radius: 15px;
+  background-color: var(--text-accent) !important;
+}
+
+/* Tag Pane Elements */
+.tag-pane-tag-count,
+.tag-pane-tag-text {
+  background-color: var(--text-accent);
+  border: none;
+  color: white;
+  font-size: 11px;
+  padding: 1px 8px;
+  border-radius: 14px;
+}
+
+.tag-pane-tag:hover .tag-pane-tag-count {
+  background-color: var(--background-modifier-hover);
+}

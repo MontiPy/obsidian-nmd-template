@@ -1,0 +1,38 @@
+/* Custom Scrollbar
+ * Minimal, clean scrollbars with Tokyo Night colors
+ * Source: Dmytro-Shulha/obsidian-css-snippets
+ */
+
+/* Scrollbar width */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+/* Track (background) */
+::-webkit-scrollbar-track {
+  background: var(--background-primary);
+  border-radius: 10px;
+}
+
+/* Handle (thumb) */
+::-webkit-scrollbar-thumb {
+  background: var(--background-modifier-border);
+  border-radius: 10px;
+  border: 2px solid var(--background-primary);
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Handle when active/dragging */
+::-webkit-scrollbar-thumb:active {
+  background: var(--text-accent);
+}
+
+/* Corner where horizontal and vertical scrollbars meet */
+::-webkit-scrollbar-corner {
+  background: var(--background-primary);
+}

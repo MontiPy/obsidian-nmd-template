@@ -1,0 +1,139 @@
+/* Tokyo Night Theme Enhancements
+ * Additional tweaks optimized for Tokyo Night theme
+ * Complements your existing Style Settings
+ */
+
+/* Use your custom Tokyo Night colors */
+body.theme-dark {
+  --bg-custom: #24283B;
+  --bg-dark-custom: #1F2335;
+  --bg-highlight-custom: #292E42;
+
+  /* Tokyo Night accent colors */
+  --tokyo-blue: #7AA2F7;
+  --tokyo-cyan: #7DCFFF;
+  --tokyo-green: #9ECE6A;
+  --tokyo-yellow: #E0AF68;
+  --tokyo-orange: #FF9E64;
+  --tokyo-red: #F7768E;
+  --tokyo-magenta: #BB9AF7;
+  --tokyo-purple: #9D7CD8;
+}
+
+/* Active line highlight */
+.cm-active,
+.cm-activeLine {
+  background-color: var(--bg-highlight-custom) !important;
+}
+
+/* Selected text */
+.cm-selectionBackground,
+::selection {
+  background-color: var(--bg-highlight-custom) !important;
+}
+
+/* Sidebar backgrounds */
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder.mod-root > .nav-folder-children,
+.workspace-leaf-content[data-type="search"] .search-result-container,
+.workspace-leaf-content[data-type="backlink"] .search-result-container {
+  background-color: var(--bg-dark-custom);
+}
+
+/* Active file in sidebar */
+.nav-file-title.is-active {
+  background-color: var(--bg-highlight-custom) !important;
+  color: var(--tokyo-blue) !important;
+  font-weight: 500;
+}
+
+/* Highlight matching text in search */
+.search-result-file-match {
+  background-color: var(--tokyo-yellow);
+  color: var(--bg-custom);
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+/* Graph view node colors */
+.graph-view.color-fill-tag {
+  color: var(--tokyo-purple);
+}
+
+.graph-view.color-fill-attachment {
+  color: var(--tokyo-cyan);
+}
+
+.graph-view.color-fill-unresolved {
+  color: var(--tokyo-red);
+}
+
+/* Code block enhancements */
+.markdown-preview-view pre {
+  background-color: var(--bg-dark-custom) !important;
+  border: 1px solid var(--bg-highlight-custom);
+  border-radius: 6px;
+}
+
+.markdown-preview-view code {
+  background-color: var(--bg-highlight-custom) !important;
+  color: var(--tokyo-cyan);
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+/* Inline code in editor */
+.cm-inline-code {
+  color: var(--tokyo-cyan) !important;
+  background-color: var(--bg-highlight-custom) !important;
+}
+
+/* Header colors inspired by Tokyo Night */
+.markdown-preview-view h1,
+.cm-header-1 {
+  color: var(--tokyo-blue) !important;
+}
+
+.markdown-preview-view h2,
+.cm-header-2 {
+  color: var(--tokyo-purple) !important;
+}
+
+.markdown-preview-view h3,
+.cm-header-3 {
+  color: var(--tokyo-cyan) !important;
+}
+
+.markdown-preview-view h4,
+.cm-header-4 {
+  color: var(--tokyo-green) !important;
+}
+
+.markdown-preview-view h5,
+.cm-header-5 {
+  color: var(--tokyo-yellow) !important;
+}
+
+.markdown-preview-view h6,
+.cm-header-6 {
+  color: var(--tokyo-orange) !important;
+}
+
+/* Links */
+.markdown-preview-view .internal-link {
+  color: var(--tokyo-blue);
+}
+
+.markdown-preview-view .external-link {
+  color: var(--tokyo-cyan);
+}
+
+/* Status bar */
+.status-bar {
+  background-color: var(--bg-dark-custom);
+  border-top: 1px solid var(--bg-highlight-custom);
+}
+
+/* Ribbon */
+.workspace-ribbon {
+  background-color: var(--bg-dark-custom);
+}

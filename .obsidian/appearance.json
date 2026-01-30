@@ -1,0 +1,23 @@
+{
+  "cssTheme": "Tokyo Night",
+  "theme": "system",
+  "interfaceFontFamily": "Yu Gothic",
+  "textFontFamily": "Yu Gothic",
+  "monospaceFontFamily": "Yu Gothic",
+  "baseFontSize": 12,
+  "nativeMenus": true,
+  "accentColor": "",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "dataview-tables",
+    "kanban-improvements",
+    "checkbox-styling",
+    "tokyo-night-enhancements",
+    "custom-scrollbar",
+    "tag-pills",
+    "clean-embeds",
+    "beautiful-blockquotes",
+    "table-column-widths",
+    "pretty-tables"
+  ]
+}

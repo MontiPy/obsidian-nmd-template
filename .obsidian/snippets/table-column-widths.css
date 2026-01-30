@@ -1,0 +1,88 @@
+/* Table Column Width Control
+ * Set specific percentage widths for table columns
+ * Usage: Add cssclass: col-widths to frontmatter
+ */
+
+/* Enable fixed table layout for predictable column widths */
+.col-widths table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+/* 6-Column Layout - Customize these percentages as needed */
+.col-widths table th:nth-child(1),
+.col-widths table td:nth-child(1) {
+  width: 5%;  /* Column 1 - adjust this */
+}
+
+.col-widths table th:nth-child(2),
+.col-widths table td:nth-child(2) {
+  width: 30%;  /* Column 2 - adjust this */
+}
+
+.col-widths table th:nth-child(3),
+.col-widths table td:nth-child(3) {
+  width: 35%;  /* Column 3 - adjust this */
+}
+
+.col-widths table th:nth-child(4),
+.col-widths table td:nth-child(4) {
+  width: 10%;  /* Column 4 - adjust this */
+}
+
+.col-widths table th:nth-child(5),
+.col-widths table td:nth-child(5) {
+  width: 10%;  /* Column 5 - adjust this */
+}
+
+.col-widths table th:nth-child(6),
+.col-widths table td:nth-child(6) {
+  width: 10%;  /* Column 6 - adjust this */
+}
+
+/* Optional: Prevent text overflow */
+.col-widths table td,
+.col-widths table th {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Optional: Allow text wrapping instead of truncation */
+.col-widths.wrap table td,
+.col-widths.wrap table th {
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+/* Alternative: Specific widths for different table types */
+/* Example: Discussion Log layout */
+.discussion-log table th:nth-child(1),
+.discussion-log table td:nth-child(1) {
+  width: 3%;  /* # column */
+}
+
+.discussion-log table th:nth-child(2),
+.discussion-log table td:nth-child(2) {
+  width: 37%;  /* Concern/Topic */
+}
+
+.discussion-log table th:nth-child(3),
+.discussion-log table td:nth-child(3) {
+  width: 40%;  /* Next Steps */
+}
+
+.discussion-log table th:nth-child(4),
+.discussion-log table td:nth-child(4) {
+  width: 10%;  /* Owner */
+}
+
+.discussion-log table th:nth-child(5),
+.discussion-log table td:nth-child(5) {
+  width: 7%;  /* Due */
+}
+
+.discussion-log table th:nth-child(6),
+.discussion-log table td:nth-child(6) {
+  width: 3%;  /* Status */
+}

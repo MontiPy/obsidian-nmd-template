@@ -1,0 +1,37 @@
+/* Image Zoom on Hover
+ * Creates a smooth zoom effect when hovering over images
+ * Popular community snippet
+ */
+
+/* Zoom effect for images in preview mode */
+.markdown-preview-view img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: zoom-in;
+  border-radius: 4px;
+}
+
+.markdown-preview-view img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  z-index: 100;
+  position: relative;
+}
+
+/* Alternative: Larger zoom on click */
+.markdown-preview-view img:active {
+  transform: scale(1.5);
+  transition: transform 0.2s ease;
+  cursor: zoom-out;
+}
+
+/* Ensure images don't overflow container */
+.markdown-preview-view .internal-embed img,
+.markdown-preview-view img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Optional: Add a subtle border */
+.markdown-preview-view img {
+  border: 1px solid var(--background-modifier-border);
+}

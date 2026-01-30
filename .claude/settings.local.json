@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "WebSearch",
+      "Bash(done)",
+      "Bash(wc:*)",
+      "WebFetch(domain:ltroj.medium.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:prakashjoshipax.com)",
+      "WebFetch(domain:www.xda-developers.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:forum.obsidian.md)",
+      "Bash(git init:*)"
+    ]
+  }
+}

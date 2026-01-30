@@ -1,0 +1,67 @@
+/* Clean Embeds - Vault-Wide
+ * Makes embedded notes blend seamlessly with content
+ * Removes titles, borders, padding, and margins
+ * Source: Dmytro-Shulha/obsidian-css-snippets
+ */
+
+/* Remove embed title */
+.markdown-embed-title {
+  display: none;
+}
+
+/* Remove borders and adjust spacing */
+.markdown-preview-view .markdown-embed {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Hide/show embed link icon */
+.markdown-embed-link {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.markdown-embed:hover .markdown-embed-link {
+  opacity: 0.5;
+}
+
+.markdown-embed-link:hover {
+  opacity: 1 !important;
+}
+
+/* Adjust file embed link styling */
+.file-embed-link {
+  top: 0;
+  right: 0;
+}
+
+.file-embed-link svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Clean up internal embeds */
+.internal-embed {
+  display: block;
+}
+
+/* Remove file embed borders and padding */
+.file-embed {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Optional: Add subtle background on hover */
+.markdown-embed:hover {
+  background-color: var(--background-secondary);
+  border-radius: 4px;
+  padding: 8px;
+  margin: -8px;
+}

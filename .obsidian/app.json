@@ -1,0 +1,13 @@
+{
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "readableLineLength": false,
+  "strictLineBreaks": false,
+  "pdfExportSettings": {
+    "includeName": false,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "2",
+    "downscalePercent": 75
+  }
+}

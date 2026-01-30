@@ -1,0 +1,80 @@
+/* Kanban Board Improvements
+ * Better spacing, styling, and visual hierarchy for Kanban boards
+ * Works with the Obsidian Kanban plugin
+ */
+
+/* Kanban board background */
+.kanban-plugin__board {
+  background: var(--background-primary);
+  padding: 10px;
+}
+
+/* Lane/Column styling */
+.kanban-plugin__lane {
+  background: var(--background-primary-alt);
+  border-radius: 8px;
+  margin: 0 8px;
+  padding: 12px;
+  min-width: 280px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Lane header */
+.kanban-plugin__lane-header {
+  font-weight: 600;
+  font-size: 1.1em;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-accent);
+  color: var(--text-accent);
+}
+
+/* Card styling */
+.kanban-plugin__item {
+  background: var(--background-secondary);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 3px solid var(--text-accent);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.kanban-plugin__item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Dragging state */
+.kanban-plugin__item.is-dragging {
+  opacity: 0.5;
+  transform: rotate(2deg);
+}
+
+/* Add button styling */
+.kanban-plugin__lane-action-wrapper {
+  margin-top: 8px;
+}
+
+.kanban-plugin__lane-action {
+  background: var(--background-modifier-border);
+  border-radius: 4px;
+  padding: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.kanban-plugin__lane-action:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Item count badge */
+.kanban-plugin__item-count {
+  background: var(--text-accent);
+  color: white;
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-size: 0.85em;
+  font-weight: 600;
+}

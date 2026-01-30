@@ -1,0 +1,99 @@
+/* Dataview Table Enhancements
+ * Improved styling for Dataview query results
+ * Works with your Dataview plugin
+ */
+
+/* Dataview table container */
+.dataview.table-view-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+/* Table headers */
+.dataview.table-view-table thead.table-view-thead {
+  background: var(--background-secondary);
+  border-bottom: 2px solid var(--text-accent);
+}
+
+.dataview.table-view-table thead.table-view-thead th {
+  padding: 12px 8px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-accent);
+  position: sticky;
+  top: 0;
+  background: var(--background-secondary);
+}
+
+/* Table rows */
+.dataview.table-view-table tbody.table-view-tbody tr {
+  border-bottom: 1px solid var(--background-modifier-border);
+  transition: background-color 0.2s;
+}
+
+.dataview.table-view-table tbody.table-view-tbody tr:hover {
+  background-color: var(--background-secondary);
+}
+
+/* Alternating row colors */
+.dataview.table-view-table tbody.table-view-tbody tr:nth-child(even) {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+/* Table cells */
+.dataview.table-view-table tbody.table-view-tbody td {
+  padding: 10px 8px;
+  vertical-align: top;
+}
+
+/* Links in dataview tables */
+.dataview.table-view-table a.internal-link {
+  color: var(--text-accent);
+  text-decoration: none;
+}
+
+.dataview.table-view-table a.internal-link:hover {
+  text-decoration: underline;
+}
+
+/* Dataview inline fields */
+.dataview.inline-field-key {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.dataview.inline-field-value {
+  color: var(--text-normal);
+}
+
+/* Task list results */
+.dataview.task-list-basic-item {
+  padding: 4px 0;
+}
+
+.dataview.task-list-item {
+  border-left: 3px solid var(--text-accent);
+  padding-left: 8px;
+  margin: 4px 0;
+}
+
+/* List view styling */
+.dataview.list-view-ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.dataview.list-view-ul li {
+  padding: 6px 0;
+  padding-left: 1.5em;
+  position: relative;
+}
+
+.dataview.list-view-ul li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--text-accent);
+  font-weight: bold;
+}

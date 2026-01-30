@@ -1,0 +1,117 @@
+/* Pretty Tables - LaTeX Academic Style
+ * Professional table styling with hover effects
+ * Source: Dmytro-Shulha/obsidian-css-snippets
+ * Usage: Add cssclass: academia to frontmatter
+ */
+
+/* LaTeX-style academic tables - Dark theme compatible */
+.academia table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: auto;
+  max-width: 100%;
+  border-top: 2.27px solid var(--text-accent);
+  border-bottom: 2.27px solid var(--text-accent);
+  overflow-x: auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.academia th,
+.academia td {
+  border: 0 none !important;
+  text-align: left;
+  padding: 0.5rem;
+  line-height: 1.1;
+}
+
+.academia tr:hover,
+.academia td:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.academia table > tbody > tr:first-child > td,
+.academia table > tbody > tr:first-child > th {
+  border-top: 1.36px solid var(--background-modifier-border) !important;
+}
+
+.academia table > tbody > tr:last-child > td,
+.academia table > tbody > tr:last-child > th {
+  border-bottom: 1.36px solid var(--background-modifier-border) !important;
+}
+
+.academia thead th {
+  background-color: var(--background-secondary) !important;
+  font-weight: 700;
+  color: var(--text-accent);
+}
+
+/* Alternating row colors - visible on dark theme */
+.academia tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.academia tr:nth-child(odd) {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Alternative: Typora table styling - Dark theme compatible */
+.typora-tables table {
+  padding: 0;
+  word-break: initial;
+}
+
+.typora-tables table tr {
+  border-top: 1px solid var(--background-modifier-border);
+  margin: 0;
+  padding: 0;
+}
+
+.typora-tables table tr:nth-child(2n) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.typora-tables table tr th {
+  font-weight: bold;
+  border: 1px solid var(--background-modifier-border);
+  text-align: left;
+  margin: 0;
+  padding: 6px 13px;
+  background-color: var(--background-secondary);
+}
+
+.typora-tables table tr td {
+  border: 1px solid var(--background-modifier-border);
+  text-align: left;
+  margin: 0;
+  padding: 6px 13px;
+}
+
+.typora-tables table tr th:first-child,
+.typora-tables table tr td:first-child {
+  margin-top: 0;
+}
+
+.typora-tables table tr th:last-child,
+.typora-tables table tr td:last-child {
+  margin-bottom: 0;
+}
+
+/* Expand table cells on click */
+.markdown-preview-view table {
+  position: relative;
+}
+
+tr {
+  position: relative;
+}
+
+td:active {
+  position: absolute;
+  background: var(--background-primary);
+  width: 100%;
+  left: 0;
+  transition: .2s;
+  transform: scale(1.02);
+  border-radius: 15px;
+  z-index: 100;
+}
