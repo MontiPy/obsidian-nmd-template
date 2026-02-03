@@ -1,34 +1,39 @@
 # Exclude all meeting notes and personal content, but keep folder structure
 # Keep README.md and .gitkeep files to preserve directory structure
 
+00_Inbox/**
+!00_Inbox/
+!00_Inbox/README.md
+!00_Inbox/**/
+!00_Inbox/**/.gitkeep
+
 02_Meetings/**
 !02_Meetings/
 !02_Meetings/README.md
+!02_Meetings/**/
 !02_Meetings/**/.gitkeep
+
+03_Entities/**
+!03_Entities/
+!03_Entities/README.md
+!03_Entities/**/
+!03_Entities/**/.gitkeep
+
+04_Notes/**
+!04_Notes/
+!04_Notes/README.md
+!04_Notes/**/
+!04_Notes/**/.gitkeep
 
 05_Daily/**
 !05_Daily/
 !05_Daily/README.md
 !05_Daily/**/.gitkeep
 
-04_Notes/**
-!04_Notes/
-!04_Notes/README.md
-!04_Notes/**/.gitkeep
-
-00_Inbox/**
-!00_Inbox/
-!00_Inbox/README.md
-!00_Inbox/**/.gitkeep
-
-03_Entities/**
-!03_Entities/
-!03_Entities/README.md
-!03_Entities/**/.gitkeep
-
 99_Archive/**
 !99_Archive/
 !99_Archive/README.md
+!99_Archive/**/
 !99_Archive/**/.gitkeep
 
 # Include templates and dashboards
@@ -44,3 +49,5 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+.claude
